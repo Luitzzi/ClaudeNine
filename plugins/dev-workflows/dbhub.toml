@@ -1,0 +1,14 @@
+[[sources]]
+id = "postgres"
+dsn = "${DB_MCP_DSN}"
+query_timeout = 15
+
+[[tools]]
+name = "search_objects"
+source = "postgres"
+
+[[tools]]
+name = "execute_sql"
+source = "postgres"
+readonly = true
+max_rows = 100

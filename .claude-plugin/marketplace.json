@@ -1,0 +1,8 @@
+{
+  "name": "ClaudeNine",
+  "description": "Personal development plugins",
+  "owner": { "name": "Luis Gerlinger" },
+  "plugins": [
+    { "name": "dev-workflows", "source": "./plugins/dev-workflows", "description": "Workflows, reviewer and read-only Postgres access" }
+  ]
+}
